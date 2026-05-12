@@ -1,0 +1,6 @@
+function X = loopPadding(X,Size)
+X = cat(2,X(:,end-Size(2)+1:end,:,:,:),...
+    X,X(:,1:Size(2),:,:,:));
+X = cat(1,X(end-Size(1)+1:end,:,:,:,:),...
+    X,X(1:Size(1),:,:,:,:));
+end
